@@ -110,7 +110,7 @@ const userData = {
     twitter: "https://twitter.com/SergioLissanou",
     linkedin: "https://linkedin.com/in/sergiolissanou",
     github: "https://github.com/Sergitodelavega",
-    facebook: "https://facebook.com/",
+    facebook: "https://facebook.com/SergioLissanou",
     peerlist: "https://peerlist.io/Sergitodelavega",
   },
 };
