@@ -1,11 +1,11 @@
 const userData = {
-  githubUsername: "manuarora700",
-  name: "Manu Arora",
+  githubUsername: "Sergitodelavega",
+  name: "Sergio Lissanou",
   designation: "Full-Stack Developer",
   avatarUrl: "/avatar.png",
-  email: "manuarorawork@gmail.com",
-  phone: "+91 9587738861",
-  address: "Jaipur, Rajasthan, India.",
+  email: "lissanousergio@gmail.com",
+  phone: "+229 01 98 52 61 32",
+  address: "Aidegnon, Abomey-Calavi, Bénin.",
   projects: [
     {
       title: "Tailwind Master Kit",
@@ -104,14 +104,14 @@ const userData = {
     },
   ],
   resumeUrl:
-    "https://drive.google.com/file/d/1xmE3BOmgM7TAOOgVp36xQIQvYDntDYoo/view?usp=sharing",
+    "https://drive.google.com/file/d/1D-KAX3Jy-SEdmeyjBEvFNDzH2JT1yVJQ/view?usp=drive_link",
   socialLinks: {
-    instagram: "https://instagram.com/maninthere",
-    twitter: "https://twitter.com/mannupaaji",
-    linkedin: "https://linkedin.com/in/manuarora28",
-    github: "https://github.com/manuarora700",
+    instagram: "https://instagram.com/sergiolissanou",
+    twitter: "https://twitter.com/SergioLissanou",
+    linkedin: "https://linkedin.com/in/sergiolissanou",
+    github: "https://github.com/Sergitodelavega",
     facebook: "https://facebook.com/",
-    peerlist: "https://peerlist.io/manuarora",
+    peerlist: "https://peerlist.io/Sergitodelavega",
   },
 };
 

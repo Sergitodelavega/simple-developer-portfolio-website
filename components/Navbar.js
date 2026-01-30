@@ -15,8 +15,8 @@ export default function Navbar() {
   }, []);
 
   return (
-    <div className="max-w-6xl  mx-auto px-4 py-10 md:py-20">
-      <div className="flex  md:flex-row justify-between items-center">
+    <div className="max-w-6xl mx-auto px-4 py-10 md:py-12">
+      <div className="flex md:flex-row justify-between items-center">
         <div className="flex flex-col">
           <Link href="/">
             <h1 className="font-semibold text-xl dark:text-gray-100">
@@ -28,13 +28,13 @@ export default function Navbar() {
           </Link>
         </div>
 
-        <div className="space-x-8 hidden md:block">
+        <div className="space-x-10 hidden md:block">
           <Link
             href="/about"
             className={`text-base  ${
               router.asPath === "/about"
                 ? "text-gray-800 font-bold dark:text-gray-400"
-                : "text-gray-600 dark:text-gray-300 font-normal "
+                : "text-gray-600 font-normal dark:text-gray-300"
             }`}
           >
             About{" "}
@@ -54,6 +54,7 @@ export default function Navbar() {
               </svg>
             )}
           </Link>
+
           <Link
             href="/projects"
             className={`text-base  ${
@@ -132,7 +133,7 @@ export default function Navbar() {
         </div>
 
         <div className="space-x-4 flex flex-row items-center">
-          <a href={userData.socialLinks.instagram} x>
+          <a href={userData.socialLinks.instagram}>
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="16"
@@ -208,6 +209,8 @@ export default function Navbar() {
           </button>
         </div>
       </div>
+
+
       <div className="space-x-8 block md:hidden mt-4">
         <Link
           href="/about"
