@@ -210,7 +210,7 @@ export default function Navbar() {
         </div>
       </div>
 
-
+{/* 
       <div className="space-x-8 block md:hidden mt-4">
         <Link
           href="/about"
@@ -236,7 +236,7 @@ export default function Navbar() {
         >
           Contact
         </Link>
-      </div>
+      </div> */}
     </div>
   );
 }
